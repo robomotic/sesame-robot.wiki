@@ -21,6 +21,8 @@ We have considered also: Lora, Sigfox, Bluetooth, Wifi but those protocols are t
 
 Spring legs: we are working on modified legs that have a spring which introduces non-linear dynamics which should be harder to learn, for now we have 3 possible designs we are considering mechanically.
 
+An ESP-32 debug board like this one with a touch [screen](https://www.lcdwiki.com/2.8inch_ESP32-32E_Display) with support of ESP-NOW it should be possible to see the live stream of data and some simple debugging. 
+
 # Simulators
 Although we are not interested in sim2real approaches is still of interest comparing what the robot would have learned in a simulated scenario vs the real world and see how transferability is affected.
 
