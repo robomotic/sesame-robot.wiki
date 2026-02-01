@@ -24,6 +24,13 @@ Spring legs: we are working on modified legs that have a spring which introduces
 # Simulators
 Although we are not interested in sim2real approaches is still of interest comparing what the robot would have learned in a simulated scenario vs the real world and see how transferability is affected.
 
-The go to platform for that is the Nvidia ISAAC simulator and Lab however they require expensive GPU machines which either you have to build locally or rent on the cloud on Brev.
+The go to platform for that is the Nvidia ISAAC simulator and Lab however they require expensive GPU machines which either you have to build locally or rent on the cloud on [Brev](https://developer.nvidia.com/brev).
 
+Requirements: [local PC](https://docs.isaacsim.omniverse.nvidia.com/5.1.0/installation/requirements.html)
 Those platforms requires either a MuJOCO or URDF format which we have to produce.
+
+## UDRF editors
+[URDF Creator](https://lever-robotics.github.io/URDF_creator/)
+[Robot Viewer](https://viewer.robotsfan.com/)
+
+[UDRF Studio](https://urdf.d-robotics.cc/)
